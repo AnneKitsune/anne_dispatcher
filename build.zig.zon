@@ -1,0 +1,18 @@
+.{
+    .name = .anne_dispatcher,
+    .fingerprint = 0x24a5a18b60ee1604,
+    .version = "0.0.0",
+    .dependencies = .{
+        .anne_benchmark = .{
+            .url = "https://github.com/AnneKitsune/anne_benchmark/archive/refs/tags/1.4.0.zip",
+            .hash = "anne_benchmark-1.4.0-DXcAMpIrAAA9aNDhAdP0IBOQaZscjVwz7Udtk_QXePSw",
+        },
+    },
+    .paths = .{
+        "build.zig",
+        "build.zig.zon",
+        "src",
+        "LICENSE",
+        "README.md",
+    },
+}
