@@ -1,7 +1,7 @@
 .{
     .name = .anne_dispatcher,
     .fingerprint = 0x24a5a18b60ee1604,
-    .version = "0.0.0",
+    .version = "1.0.0",
     .dependencies = .{
         .anne_benchmark = .{
             .url = "https://github.com/AnneKitsune/anne_benchmark/archive/refs/tags/1.4.0.zip",
